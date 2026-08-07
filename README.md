@@ -114,7 +114,7 @@
 添加已订阅的日历
 
 3. 输入：
-https://raw.githubusercontent.com/YICHENG-A/2026-china-calendar/main/China_Global_Culture_Calendar_2026.ics
+https://raw.githubusercontent.com/YICHENG-A/2026-china-calendar/main/China_Calendar_2026_Final.ics
 
 4. 保存即可。
 
